@@ -15,6 +15,7 @@
     </div>
     <nav id="main-nav" aria-label="Main navigation">
       <a href="#games">My Games</a>
+      <a href="#contact"> Contact Admin </a>
     </nav>
   </header>
 
@@ -56,11 +57,23 @@
         </article>
       </div>
     </section>
+    <section id="contact">
+      <h2> Message the Site Admin </h2>
+      <form id="contactForm" novalidate> 
+        <div class="form-group">
+          <label for = "nameInput"> Name (First and Last): </label>
+          <input type="text" id="nameInput" name="name" placeholder = "e.g. Mark Adams">
+          <p id="nameError" class="error-msg"> </p>
+          <div class="form-group">
+          </div>
+    </section>
+    
+    
   </main>
 
   <footer>
     <p>&copy; 2026 Created by Sudesh Neupane for CSC 105</p>
   </footer>
-  
+  <script src="script.js"> </script>
 </body>
 </html>
