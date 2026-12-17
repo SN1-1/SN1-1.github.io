@@ -39,14 +39,15 @@ h2 {}
   color: #ffffff;
 }
 
-
-
-/* schedule background color */
+/* schedule */
 #schedule {
   background-color: #ffffff;
+  padding: 16px;
+  border: 2px solid #c59b27;
+  margin-bottom: 24px;
 }
 
-/* course name header coloring/sizing */
+/* course name */
 .course-name {
   color: #4b2e83;
   font-size: 20px;
@@ -58,4 +59,7 @@ footer {
   text-align: center;
   color: #555555;
   font-size: 14px;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  margin-top: 24px;
 }
