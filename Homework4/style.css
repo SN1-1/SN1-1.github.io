@@ -49,15 +49,17 @@ h2 {}
 
 .course-list {
   display: flex;
-  flex-wrap: wrap:
-  gap: 16px;
+  flex-direction: column:
+  gap: 0px;
   }
 
 .course-card {
   background-color: #ffffff;
-  padding: 12px;
+  padding: 24px 16px;
   border: 1px solid #cccccc;
   box-sizing: border-box;
+  width: 100%
+  text-align: center;
 }
   
 /* course name */
@@ -83,9 +85,6 @@ footer {
   body {
     margin: 40px 80px;
   }
-  .course-card {
-    width: calc(33.33% - 16px);
-  }
 }
 
 /* Tablet max-width: 1024px */
@@ -93,14 +92,11 @@ footer {
   body {
     font-size: 17px;
   }
-  .course-card {
-    width: calc(50% - 16px);
-  }
 }
 
 /* Mobile max-width: 600px */
 @media (max-width: 600px) {
-  #top-header, #main-nav, .course-list {
+  #top-header, #main-nav {
     flex-direction: column;
     text-align: center; 
   }
@@ -108,9 +104,6 @@ footer {
     padding: 14px 20px;
     font-size: 18px;
     display: block;
-  }
-  .course-card {
-    width: 100%;
   }
 }
 
