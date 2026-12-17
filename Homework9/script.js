@@ -21,4 +21,26 @@ contactForm.addEventListener("submit", function (event) {
   const nameValue = nameInput.value.trim();
   const emailValue = emailInput.value.trim();
   const messageValue = messageInput.value.trim();
+
+  //name valid
+  if (nameValue === "") {
+    nameError.textContent = "Name cannot be blank.";
+    isValid = false;
+  } else if (!nameValue.includes(" ")) {
+    nameError.textContent = "Please include first and last name.";
+    isValid = false;
+  }
+  // valid email
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (emailValue === "") {
+    emailError.textContent = "Email cannot be blank.";
+    isValid = false;
+  } else if (!emailPattern.test(emailValue)) {
+    emailError.textContent = "Please enter a valid email address.";
+    isValid = false;
+  }
+
+
+
+  //valid message
 }
