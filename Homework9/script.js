@@ -43,4 +43,16 @@ contactForm.addEventListener("submit", function (event) {
 
 
   //valid message
-}
+   if (messageValue === "") {
+    messageError.textContent = "Message cannot be blank.";
+    isValid = false;
+  } else if (messageValue.length > 300) {
+    messageError.textContent = "Message must be 300 characters or fewer (currently " + messageValue.length + ").";
+    isValid = false;
+  }
+
+  if (isValid) {
+    successMsg.textContent = "Form is valid! Your message is ready to send.";
+    contactForm.reset();
+  }
+});
