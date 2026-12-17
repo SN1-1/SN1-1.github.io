@@ -1,7 +1,7 @@
 body {
   background-color: #f0f0f5;
   font-family: Arial, sans-serif;
-  Color: #222222:
+  Color: #222222;
   font-size: 16px;
 }
 h1 {
@@ -17,7 +17,7 @@ h1 {
 
 /* course name header coloring/sizing */
 .course-name {
-  color: #4b2e83
+  color: #4b2e83;
   font-size: 20px;
 }
 
