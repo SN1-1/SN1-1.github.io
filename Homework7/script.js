@@ -1,6 +1,6 @@
 const btn = document.querySelector("#addTaskBtn");
-const taskInput = document.querySelector(#taskInput);
-const taskList = document.querySelector(#taskList);
+const taskInput = document.querySelector("#taskInput");
+const taskList = document.querySelector("#taskList");
 
 function addTask() {
   // read text from input field 
