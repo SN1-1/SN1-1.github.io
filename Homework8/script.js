@@ -29,3 +29,41 @@ const courses = [
 const courseList = document.querySelector(".course-list");
 const searchInput = document.querySelector("#searchInput");
 const searchBtn = document.querySelector("#searchBtn");
+
+// add every course from the JS list into .course-list when the page loads
+for (let i = 0; i < courses.length; i++) {
+  const card = document.createElement("div");
+  card.classList.add("course-card");
+
+  const title = document.createElement("h2");
+  title.classList.add("course-name");
+  title.textContent = courses[i].name;
+
+  const desc = document.createElement("p");
+  desc.textContent = courses[i].description;
+
+  card.appendChild(title);
+  card.appendChild(desc);
+  courseList.appendChild(card);
+}
+
+// Filters course cards when search is clicked
+function searchCourses() {
+  const searchedString = searchInput.value.trim();
+  const cards = document.querySelectorAll(".course-card");
+
+  for (let i = 0; i < cards.length; i++) {
+    const elementText = cards[i].textContent;
+
+    if (elementText.toLowerCase().includes(searchedString.toLowerCase())) {
+      // Display element
+      cards[i].classList.remove("hidden");
+    } else {
+      // Hide element
+      cards[i].classList.add("hidden");
+    }
+  }
+}
+
+searchBtn.addEventListener("click", searchCourses);
+
