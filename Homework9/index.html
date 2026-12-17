@@ -65,7 +65,23 @@
           <input type="text" id="nameInput" name="name" placeholder = "e.g. Mark Adams">
           <p id="nameError" class="error-msg"> </p>
           <div class="form-group">
-          </div>
+            <label for="emailInput">Email:</label>
+          <input type="email" id="emailInput" name="email" placeholder="e.g. name@example.com">
+          <p id="emailError" class="error-msg"></p>
+          </div> 
+          
+        <div class="form-group">
+          <label for="messageInput">Message (max 300 characters):</label>
+          <textarea id="messageInput" name="message" rows="4" placeholder="Write your message here..."></textarea>
+          <p id="messageError" class="error-msg"></p>
+        </div> 
+        <button type="submit" id="submitBtn">Send Message</button>
+        <p id="successMsg" class="success-msg"></p>
+      </form>
+
+          
+
+          
     </section>
     
     
