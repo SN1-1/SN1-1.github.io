@@ -155,4 +155,33 @@ footer {
   font-weight: bold;
   margin-top: 10px;
 }
+footer {
+  text-align: center;
+  color: #4a5568;
+  font-size: 14px;
+  padding: 12px;
+  border-top: 1px solid #cbd5e1;
+  margin-top: 24px;
+}
+
+@media (min-width: 1025px) {
+  body {
+    margin: 20px 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  #top-header, #main-nav {
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+  }
+
+  #main-nav a {
+    display: block;
+  }
 
