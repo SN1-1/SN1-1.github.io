@@ -13,5 +13,19 @@ function addTask() {
 
   
 }
-btn.addEventListener("click", addTask);
+document.querySelector("#addTaskBtn").addEventListener("click", addTask);
 
+
+
+
+function removeTask() {
+  const li = document.remove();
+  
+}
+
+
+
+
+
+
+document.querySelector("#removeTaskBtn").addEventListener("click", removeTask);
