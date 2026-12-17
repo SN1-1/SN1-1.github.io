@@ -8,24 +8,27 @@ function addTask() {
 
   const li = document.createElement("li");
   li.textContent = taskText + " ";
+  const completeBtn = document.createElement("button");
+  completeBtn.textContent = "Complete";
+  completeBtn.addEventListener("click", function () {
+     li.classList.toggle("completed");
+  });
 
+  const removeBtn = document.createElement("button");
+  removeBtn.textContent = "Remove";
+  removeBtn.addEventListener("click", function () {
+      li.remove();
+  });
+
+  li.appendChild(completeBtn);
+  li.appendChild(removeBtn);
   taskList.appendChild(li);
-
+  
+  taskInput.value = ""; 
   
 }
-document.querySelector("#addTaskBtn").addEventListener("click", addTask);
+btn.addEventListener("click", addTask);
 
 
 
 
-function removeTask() {
-  const li = document.remove();
-  
-}
-
-
-
-
-
-
-document.querySelector("#removeTaskBtn").addEventListener("click", removeTask);
