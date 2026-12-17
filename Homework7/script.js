@@ -8,6 +8,10 @@ function addTask() {
 
   const li = document.createElement("li");
   li.textContent = taskText + " ";
+
+  taskList.appendChild(li);
+
+  
 }
 btn.addEventListener("click", addTask);
 
