@@ -98,3 +98,61 @@ footer {
     display: block;
   }
 }
+
+
+/* form stuff */
+#contact {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #cbd5e1;
+  margin-top: 24px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+#submitBtn {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#submitBtn:hover {
+  background-color: #162c46;
+}
+
+.error-msg {
+  color: #b91c1c;
+  font-size: 14px;
+  margin: 4px 0 0 0;
+}
+.success-msg {
+  color: #15803d;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
