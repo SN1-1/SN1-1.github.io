@@ -2,17 +2,20 @@
 <html lang="en"> 
 
   <head>
+    <meta name= "viewport" content = "width=device-width, initial-scale=1.0">
     <title> Sudesh's Schedule </title>
     <link rel="stylesheet" href="style.css">
   </head>
 
 <body>
 
-  <header>
+  <header id= "top-header">
     <div> 
       <h1> Sudesh Neupane </h1>
-      
-      <p> Hi, I am a student of <a href="https://www.carlow.edu"> Carlow University</a> <img src="carlow-logo.webp" alt="Carlow University logo" width="16"> Below are the classes I am currently taking. </p>
+      <p> Hi, I am a student of <a href="https://www.carlow.edu"> Carlow University</a> 
+        <img src="carlow-logo.webp" alt="Carlow University logo" width="16" srcset = "carlow-logo.webp 1x, carlow-logo-high.webp 2x" > 
+        Below are the classes I am currently taking. 
+      </p>
     </div>
     <nav id="main-nav">
       <a href="#schedule"> Schedule </a>
@@ -53,36 +56,43 @@
   </section>
 
   <section id = "courses"> 
-  <div class = "course-list">
-      
-      <h2> Course Descriptions </h2> 
+    <h2> Course Descriptions </h2> 
+    <div class = "course-list">
+      <div class= "course-card">
+        <h2 class="course-name"> Basic Applied Statistics </h2>
+          <p> In this class we learn the basics of statistics and how to apply/use them </p>
+      </div>
+      <div class="course-card">
+        <h2 class="course-name"> Foundations of Writing </h2>
+        <p> Learn foundations of writing. </p>
+      </div>
   
-      <h2 class="course-name"> Basic Applied Statistics </h2>
-        <p> In this class we learn the basics of statistics and how to apply/use them </p>
-    
-      <h2 class="course-name"> Foundations of Writing </h2>
-      <p> Learn foundations of writing. </p>
-    
-    
-      <h2 class="course-name"> Programming for Everyone 1 </h2>
-      <p> Learn basics of Python </p>
-    
-      <h2 class="course-name"> Web Development </h2>
-      <p> Students learn...  </p>
-      <ul> 
-        <li> Learn HTML </li>
-        <li> Learn CSS</li>
-        <li> Learn JavaScirpt</li>
-        <li> Host their own website through GitHub Pages! </li>
-      </ul>
+      <div class="course-card">
+        <h2 class="course-name"> Programming for Everyone 1 </h2>
+        <p> Learn basics of Python </p>
+      </div>
+  
+      <div class="course-card">
+        <h2 class="course-name"> Web Development </h2>
+        <p> Students learn...  </p>
+        <ul> 
+          <li> Learn HTML </li>
+          <li> Learn CSS</li>
+          <li> Learn JavaScirpt</li>
+          <li> Host their own website through GitHub Pages! </li>
+        </ul>
+      </div>
       
-      <h2 class="course-name"> Macroeconomics </h2>
-      <p> Learn about Macroeconomics. </p>
-    
-      
-      <h2 class="course-name"> Journey to Academic Success </h2>
-      <p> Learn about resources and tips to do well academically. </p>
-  </div>
+      <div class="course-card">
+        <h2 class="course-name"> Macroeconomics </h2>
+        <p> Learn about Macroeconomics. </p>
+      </div>
+  
+      <div class="course-card">
+        <h2 class="course-name"> Journey to Academic Success </h2>
+        <p> Learn about resources and tips to do well academically. </p>
+      </div> 
+    </div>
   </section>
   
   <footer>
